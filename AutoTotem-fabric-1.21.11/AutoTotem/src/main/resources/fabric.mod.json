@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "autototem",
+  "version": "${version}",
+  "name": "Auto Totem",
+  "description": "A modern PvP utility with a click GUI. Keeps a Totem of Undying in your offhand with smart inventory management.",
+  "authors": ["Auto Totem contributors"],
+  "license": "MIT",
+  "icon": "assets/autototem/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autototem.AutoTotemMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
